@@ -4,7 +4,7 @@ title: Política de privacidad de A3sports
 
 # Política de privacidad de A3sports
 
-**Última actualización:** 19 de noviembre de 2026
+**Última actualización:** 10 de diciembre de 2026
 
 Esta política explica qué datos personales recoge A3sports, para qué los usamos, con quién los compartimos y cómo puedes consultarlos o eliminarlos. Aplica a la app móvil A3sports (Android e iOS), al panel web para negocios y al asistente de reservas por WhatsApp.
 
@@ -50,9 +50,9 @@ Puedes negar o quitar el permiso de ubicación en cualquier momento desde los aj
 - **Pedidos de la tienda:** productos, cantidades, precio, cupón, método de pago y estado del pedido.
 - **Cupones:** los cupones que agregas a tu cuenta y cuándo los usas.
 
-### Métodos de pago
+### Pagos
 
-Si guardas una tarjeta, almacenamos solo la **marca, los últimos 4 dígitos, la fecha de vencimiento y el nombre del titular**, para que puedas reconocerla. **Nunca guardamos el número completo de la tarjeta ni el código de seguridad (CVV).**
+Los pagos con tarjeta los procesa **ONVO Pay**. Los datos de tu tarjeta los escribes en el formulario de ONVO y los recibe ONVO directamente: **A3sports nunca ve ni guarda el número completo de la tarjeta ni el código de seguridad (CVV).** De cada pago guardamos el identificador que nos da ONVO, el monto, su estado (pagado o reembolsado) y la reserva o el pedido al que corresponde.
 
 ### Comunidad, torneos y partidos
 
@@ -115,6 +115,7 @@ Usamos estos servicios para que A3sports funcione. Cada uno trata los datos seg�
 | **Supabase** | Alojamiento de la base de datos, inicio de sesión y almacenamiento de fotos. |
 | **Google** | Inicio de sesión con Google. Mapas en el panel web para negocios. Generación de las respuestas del asistente de WhatsApp (Google Gemini). |
 | **Apple** | Inicio de sesión con Apple. |
+| **ONVO Pay** | Procesar los pagos con tarjeta y los reembolsos. Recibe los datos de tu tarjeta, el monto y el concepto del pago. |
 | **Meta (WhatsApp)** | Envío y recepción de los mensajes del asistente de reservas. |
 
 Cuando conversas con el asistente de WhatsApp, tus mensajes de las últimas 24 horas se envían a Google Gemini para generar la respuesta.
@@ -131,7 +132,7 @@ Estos proveedores pueden guardar y procesar tus datos en servidores fuera de Cos
 
 Guardamos tus datos mientras tu cuenta esté activa.
 
-Cuando eliminas tu cuenta, borramos tu cuenta, tu perfil, tus reservas, pedidos, cupones, métodos de pago guardados, notificaciones, favoritos, reseñas, publicaciones, "me gusta", reportes, partidos y nivel de juego. Hay algunas excepciones:
+Cuando eliminas tu cuenta, borramos tu cuenta, tu perfil, tus reservas, pedidos, cupones, notificaciones, favoritos, reseñas, publicaciones, "me gusta", reportes, partidos y nivel de juego. Hay algunas excepciones:
 
 - Si participaste en un torneo organizado por un club, el registro del torneo puede conservar el nombre con el que te inscribiste y sus resultados, pero ya no queda vinculado a tu cuenta.
 - Los mensajes de WhatsApp están asociados a tu número de teléfono, no a tu cuenta. Puedes pedirnos que los borremos escribiendo a [proyectos@a3technology.net](mailto:proyectos@a3technology.net).

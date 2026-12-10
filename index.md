@@ -6,7 +6,9 @@ title: A3sports — Políticas
 
 Documentos legales de la app A3sports, de A3 Technology.
 
+- [Términos y condiciones](terminos)
 - [Política de privacidad](privacidad)
+- [Política de cancelación](cancelacion)
 - [Eliminar tu cuenta](eliminar-cuenta)
 
 ## Padel Bot

@@ -33,7 +33,7 @@ Si tu cuenta también tiene un club registrado en el panel web, puedes eliminar 
 - Tu cuenta y tu correo electrónico.
 - Tu perfil: nombre, deportes, nivel, zona y preferencias.
 - Tus reservas y pedidos.
-- Tus cupones, puntos y métodos de pago guardados.
+- Tus cupones y puntos.
 - Tus notificaciones y clubes favoritos.
 - Tus reseñas, publicaciones, "me gusta" y reportes.
 - Tus partidos y tu historial de nivel de juego.
